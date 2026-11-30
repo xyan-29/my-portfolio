@@ -1,6 +1,6 @@
 # my portfolio
 
-my personal website, built with html and tailwind.
+my personal website, built with html and tailwind css.
 
 - a bit about me and what i like
-- a link to hackclub phantom
+- a gallery of my favorite scouting memories
