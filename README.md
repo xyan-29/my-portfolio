@@ -3,6 +3,7 @@
 hello! this my personal website, built with html and tailwind css.
 - a bit about me and what i like
 - a gallery of my favorite scouting memories
+- a carousel cool pictures from FIRST Champs 2026
 
 here's a screenshot of my project!
 ![my website](my-portfolio.jpeg)
