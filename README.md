@@ -10,10 +10,10 @@ here's a screenshot of my project!
 
 *this was mainly made following the tutorial on Phantom, but i got bored and started experimenting :)*
 
-##to access
+## to access
 you can visit this website using [this link!](https://xyan-29.github.io/my-portfolio/)
 
-##development
+## development
 
 1. clone the source code to your device
 ```sh
@@ -35,5 +35,5 @@ npm run dev
 npm run build
 ```
 
-##AI Disclosure
+## AI Disclosure
 AI was used to debug and to help find coding resources from the tailwind website
