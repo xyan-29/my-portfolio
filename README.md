@@ -11,7 +11,7 @@ here's a screenshot of my project!
 *this was mainly made following the tutorial on Phantom, but i got bored and started experimenting :)*
 
 ##to access
-you can visit this website using ![this link!](https://xyan-29.github.io/my-portfolio/)
+you can visit this website using [this link!](https://xyan-29.github.io/my-portfolio/)
 
 ##development
 
